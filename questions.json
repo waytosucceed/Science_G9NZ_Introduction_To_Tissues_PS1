@@ -1,0 +1,28 @@
+{
+  "heading": "G9NZ_Introduction To Tissues",
+  "topics": [
+    {
+      "heading": "Introduction To Tissues",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "What is cell division? Describe the different types of cell division.",
+          "text_area": "",
+          "answer": ["<b>Cell division: </b><i>“It is the process by which a cell divides to form two or more new cells. The cell that divides is known as the parent cell, and the new cells formed are called daughter cells.”</i><br>During cell division, the nucleus of the cell divides first, and this process is known as karyokinesis. After that, the cytoplasm divides, which is known as cytokinesis.<br>There are two main types of cell division: Mitosis and Meiosis.<br><b>Mitosis:</b> <i>“It is a type of cell division in which a single parent cell divides to form two identical daughter cells. Each daughter cell has the same number of chromosomes as the parent cell.”</i><br>It helps in growth, repairing, and replacement of old cells in multicellular organisms. In unicellular organisms, mitosis helps in forming two new organisms from one parent organism.<br><b>Meiosis:</b> <i>“It is a type of cell division in which a single parent cell divides to form four new daughter cells. Each daughter cell has half the number of chromosomes as the parent cell.”</i><br>This type of division occurs in the reproductive organs of multicellular organisms to produce gametes (sperm and ovum cells)."]
+        },
+        {
+          "questionNo": 2,
+          "question": "What are the different behaviours or functions of plants and animals that lead to the classification of their tissues into plant and animal tissues?",
+          "text_area": "",
+          "answer": ["Tissues in organisms can be broadly classified into plant tissues and animal tissues. <br>This classification is based on the structure, function, and behavior of the organisms. Plants are stationary and do not move, so they have a large amount of supportive tissue, which often contains dead cells. Their growth is usually limited to certain regions. In contrast, animals move in search of food, mates, and shelter, so their tissues are more flexible and specialized for movement. Animal growth occurs throughout the body. These differences in life processes and behavior are reflected in the types and organization of tissues in plants and animals."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Describe the structure of a Bunsen burner. What are its main parts and their functions?",
+          "text_area": "",
+          "answer": ["A Bunsen burner is a common laboratory instrument made up of metal parts with a rubber tube for gas supply. It is used to heat substances or carry out burning reactions. <br>It mainly consists of seven parts:<br><b>1. Base:</b> It is the broad and heavy bottom part of the Bunsen burner. It is usually made of iron metal to provide strength and stability. Its main function is to support the entire burner and prevent it from tipping over while in use.<br><b>2. Gas inlet:</b> It is a small metal tube or nozzle attached to the base. Its main function is to allow gas (like LPG or coal gas) to enter the burner.<br><b>3. Gas hose:</b> It is also known as the rubber tube. It is a flexible pipe that connects the gas inlet of the Bunsen burner to the gas supply source. It allows the fuel gas to flow safely into the burner.<br><b>4. Barrel:</b> It is a long, vertical metal tube fitted on the base of the burner. Its main function is to mix the gas with air before the mixture is burned at the top. The gas enters the barrel through the gas inlet, and air enters through the air holes.<br><b>5. Air holes:</b> They are small openings located near the bottom of the barrel. Their main function is to allow air (oxygen) to enter the barrel.<br><b>6. Collar:</b> It is a movable metal ring fitted around the lower part of the barrel, just above the air holes. Its main function is to control the amount of air that enters the burner.<br><b>7. Nozzle:</b> It is the narrow opening at the top of the barrel of the Bunsen burner. Its main function is to direct the gas and air mixture upward to produce a hot and controlled flame."]
+        }
+      ]
+    }
+  ]
+}
